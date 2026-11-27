@@ -37,5 +37,12 @@ scripts/         generate_data.py (creates the synthetic data)
 ## About the data
 All data is **synthetic**, generated with `scripts/generate_data.py` (seed 2026). The company, depots, managers and figures are fictional. The messy parts (duplicates, mixed dates, inconsistent text) were added on purpose to show real-world cleaning.
 
-## Contact
-Philip Nuhu · [LinkedIn](https://www.linkedin.com/in/philip-nuhu-data-analyst) · nuhuphilip61@gmail.com
+## Hire me for this
+
+I'm a data analyst who built the weekly sales report for 50 real depots at a large Nigerian manufacturer. I can build the same for your business:
+
+- **Sales dashboards in Excel:** clean your messy sales exports with Power Query, then KPI cards, charts and slicers on one page.
+- **Target scorecards:** actual vs target for every branch or rep, updated by picking a month.
+- **Weekly or monthly reports:** a reusable workbook you refresh in one click when new data arrives.
+
+Philip Nuhu · [LinkedIn](https://www.linkedin.com/in/philip-nuhu-data-analyst) · nuhuphilip61@gmail.com · Available for remote roles and freelance projects worldwide.
